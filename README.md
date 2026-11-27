@@ -6,6 +6,8 @@ Die Link-Zentrale zeigt dir alle Apps und Programme eines GitHub-Kontos auf eine
 - 📱 **Android:** [Link-Zentrale.apk](https://github.com/tinoknopp-rgb/Link-Zentrale-Updates/releases/latest/download/Link-Zentrale.apk)
 - 💻 **Windows:** [Link-Zentrale.exe](https://github.com/tinoknopp-rgb/Link-Zentrale-Updates/releases/latest/download/Link-Zentrale.exe)
 
+- 🔄 **Obtainium** (automatische Updates über App-Store-Ersatz): [Zu Obtainium hinzufügen](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/tinoknopp-rgb/Link-Zentrale-Updates)
+
 **Installieren**
 - **Android:** Datei öffnen → „Unbekannte Apps installieren“ erlauben → Installieren.
 - **Windows:** Doppelklick → bei der blauen Warnung „Weitere Informationen“ → „Trotzdem ausführen“. Keine Installation nötig.
