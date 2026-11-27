@@ -37,15 +37,16 @@ Der Token bleibt **nur auf deinem Gerät** und wird verschlüsselt gespeichert (
 ## 🛠 Werkzeuge (mit Token)
 | Maske | Funktion |
 |---|---|
-| 👤 Konto | Angezeigtes GitHub-Konto wechseln |
+| 👤 Konto | Angezeigtes GitHub-Konto wechseln, Hinweis „Gesendet mit Link-Zentrale“ an/aus |
 | 2 Repo & Links | Alle Links eines Repos kopieren/öffnen |
 | 3 Neues Repo | Repo anlegen (privat/öffentlich) |
 | 4 Secret | Secrets für GitHub Actions eintragen |
 | 5 Ordner | Ordner anlegen/löschen |
-| 9 Dateien hochladen | Dateien ins Repo laden |
+| 6 Dateien hochladen | Dateien ins Repo laden |
 | 7 Builds | Build starten, wiederholen, abbrechen |
 | 8 Versionen | Releases ansehen, als neueste markieren, löschen |
-| 6 Repo löschen | braucht einen Token mit Recht `delete_repo` |
+| 9 Repo-Einstellungen | öffentlich/privat, Beschreibung, Themen, Webseite |
+| 10 Repo löschen | braucht einen Token mit Recht `delete_repo` |
 
 ## ⚙️ Weitere Funktionen
 - **⭐ Feedback** (oben): Bewertung, Vorschlag oder Fehler melden – mit Token direkt, sonst öffnet sich GitHub mit vorausgefülltem Text.
