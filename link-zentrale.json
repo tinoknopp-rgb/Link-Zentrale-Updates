@@ -3,11 +3,6 @@
   "tester_text": "Gibt es für Android und Windows. Beim ersten Start einfach den GitHub-Kontonamen eingeben.",
   "links": [
     {
-      "name": "💻 Windows-Version",
-      "url": "https://github.com/tinoknopp-rgb/Link-Zentrale-Updates/releases/latest/download/Link-Zentrale.exe",
-      "info": "Link-Zentrale.exe, ohne Installation"
-    },
-    {
       "name": "🔄 Obtainium",
       "url": "https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/tinoknopp-rgb/Link-Zentrale-Updates",
       "info": "Automatische Updates per Obtainium"
